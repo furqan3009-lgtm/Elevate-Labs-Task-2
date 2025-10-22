@@ -3,6 +3,7 @@ Movie → 6.13K entries, which is 69.6% of the total dataset.
 •	This means that almost 7 out of every 10 items in your dataset are movies.
 TV Show → 2.68K entries, which is 30.39% of the total.
 •	This means about 3 out of every 10 items are TV shows.
+
 **KPI 2**
 •	The largest segment (light purple) represents 2.82K items (31.98%) — this country has the highest count of content.
 → In other words, nearly one-third of all entries are from this single country.
@@ -12,6 +13,7 @@ TV Show → 2.68K entries, which is 30.39% of the total.
 •	A few countries produce most of the content,
 •	While many others contribute small portions,
 •	With one country clearly leading (around 32% of all entries).
+
 **KPI 3**
 •	TV-MA (Mature Audience) → 3.2K titles, the highest count.
 •	This means most of the content is intended for mature audiences (typically age 17+).
@@ -26,6 +28,7 @@ TV Show → 2.68K entries, which is 30.39% of the total.
 •	The platform’s content is mostly mature-oriented (TV-MA and TV-14 together make up ~70% of total titles).
 •	Family or kid content (PG, TV-Y, TV-G) makes up only a small portion.
 •	A few incorrect or missing ratings are present.
+
 **KPI 4**
 This chart shows the number of releases per year (likely referring to movies, songs, products, or another dataset categorized by "Release_year") from around 1920 to the mid-2020s.
 •	The count remained very low and stable from 1920 until about the late 1990s.
@@ -35,6 +38,7 @@ This chart shows the number of releases per year (likely referring to movies, so
 •	The sharp rise after 2010 suggests either a rapid expansion in production/release volumes (possibly due to digital platforms, technology adoption, or industry changes).
 •	The steep dip after 2020 may reflect external factors (such as the COVID-19 pandemic, changes in industry reporting).
 This time series chart visualizes the evolving release activity over the past century, highlighting a modern surge in recent years, possibly driven by new technology and distribution methods, followed by a notable dip after the peak.
+
 **KPI 5**
 •	The y-axis shows "Count of Type," which represents how many items fall into each duration or type category.
 •	The x-axis includes both "Duration" values (mostly in minutes) and seasonal categories (e.g., "1 Season," "2 Seasons").
